@@ -1,0 +1,100 @@
+
+#root {
+  width: 100%;
+}
+
+.app {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.app h1 {
+  color: #243b80;
+  margin-bottom: 30px;
+}
+
+.emoji-container,
+.bitcoin-container {
+  background: white;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.emoji-display {
+  margin: 20px 0;
+}
+
+.emoji-display span {
+  font-size: 65px;
+}
+
+.emoji-display h3 {
+  color: #444;
+}
+
+.emoji-container button {
+  background: #4055e8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.emoji-container button:hover {
+  background: #293cc2;
+}
+
+.mood-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 15px;
+  font-size: 18px;
+}
+
+.mood-message span {
+  font-size: 35px;
+}
+
+.bitcoin-container label {
+  display: block;
+  margin: 15px;
+  font-weight: bold;
+}
+
+.bitcoin-container select {
+  padding: 10px 20px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.price-container {
+  margin-top: 25px;
+  min-height: 100px;
+}
+
+.price-result p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #16834b;
+}
+
+.price-result span {
+  color: #777;
+}
+
+.loading {
+  color: #4055e8;
+}
+
+.error {
+  color: #d32f2f;
+}

@@ -1,0 +1,165 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #263b80;
+  color: white;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a.active {
+  color: #ffd166;
+  border-bottom: 2px solid #ffd166;
+  padding-bottom: 5px;
+}
+
+.page-container {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.page-container h1 {
+  color: #263b80;
+}
+
+.emoji-container,
+.bitcoin-container {
+  background: #ffffff;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.emoji-display {
+  margin: 20px 0;
+}
+
+.emoji-display span {
+  font-size: 60px;
+}
+
+.emoji-container button,
+.login-form button {
+  background: #4055e8;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.emoji-container button:hover,
+.login-form button:hover {
+  background: #293cc2;
+}
+
+.mood-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 15px;
+}
+
+.mood-message span {
+  font-size: 30px;
+}
+
+.bitcoin-container label {
+  display: block;
+  margin: 15px;
+  font-weight: bold;
+}
+
+.bitcoin-container select {
+  padding: 10px 20px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+.price-container {
+  margin-top: 25px;
+  min-height: 100px;
+}
+
+.price-result p {
+  font-size: 28px;
+  font-weight: bold;
+  color: #16834b;
+}
+
+.price-result span {
+  color: #777;
+}
+
+.loading {
+  color: #4055e8;
+}
+
+.error {
+  color: #d32f2f;
+}
+
+.login-form {
+  max-width: 350px;
+  margin: 25px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.login-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .page-container {
+    margin: 20px 12px;
+  }
+}

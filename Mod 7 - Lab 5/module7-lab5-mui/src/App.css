@@ -1,0 +1,452 @@
+
+/* =========================================
+   1. APPLICATION LAYOUT
+========================================= */
+
+#root {
+  min-height: 100vh;
+}
+
+.app-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1160px !important;
+  margin: 0 auto;
+  padding-top: 48px;
+  padding-bottom: 55px;
+}
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
+
+.MuiAppBar-root {
+  background: #ffffff !important;
+  color: #17243b !important;
+  box-shadow: 0 2px 12px rgba(24, 45, 78, 0.06) !important;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.MuiToolbar-root {
+  min-height: 72px !important;
+  padding-left: max(24px, calc((100% - 1160px) / 2)) !important;
+  padding-right: max(24px, calc((100% - 1160px) / 2)) !important;
+}
+
+.MuiAppBar-root .MuiTypography-root {
+  color: #173b70;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.MuiAppBar-root .MuiButton-root {
+  color: #52627a;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 15px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.MuiAppBar-root .MuiButton-root:hover {
+  background: #edf4ff;
+  color: #1769c2;
+}
+
+.MuiAppBar-root .MuiButton-root.active {
+  background: #eaf2ff;
+  color: #1769c2;
+}
+
+/* =========================================
+   3. PAGE HEADINGS
+========================================= */
+
+.page-heading {
+  margin-bottom: 28px;
+}
+
+.page-heading h4 {
+  color: #17243b;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.page-heading p {
+  margin-top: 9px;
+  color: #78869b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   4. HOME PAGE HERO SECTION
+========================================= */
+
+.home-hero {
+  padding: 52px 30px !important;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f6ff 100%);
+  border: 1px solid #e5ebf4;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 30px rgba(29, 55, 92, 0.05) !important;
+}
+
+.home-hero h4 {
+  color: #173b70;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+.home-hero p {
+  color: #78869b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   5. POST LIST SECTION
+========================================= */
+
+.post-list {
+  margin-top: 42px;
+}
+
+.post-list-heading {
+  color: #17243b;
+  font-size: 23px !important;
+  font-weight: 700 !important;
+  margin-bottom: 22px !important;
+  letter-spacing: -0.4px;
+}
+
+.post-card {
+  height: 100%;
+  min-height: 190px;
+  background: #ffffff;
+  border: 1px solid #e8edf4;
+  border-radius: 14px !important;
+  box-shadow: 0 4px 15px rgba(29, 55, 92, 0.04) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(29, 55, 92, 0.11) !important;
+}
+
+.post-card .MuiCardContent-root {
+  padding: 25px !important;
+}
+
+.post-card .MuiChip-root {
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+.post-card-title {
+  color: #1c3558;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  margin-top: 14px !important;
+  margin-bottom: 10px !important;
+}
+
+.post-card-description {
+  color: #78869b;
+  font-size: 13px !important;
+  line-height: 1.8 !important;
+}
+
+/* =========================================
+   6. LOGIN PAGE
+========================================= */
+
+.login-container {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 20px;
+}
+
+.login-paper {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px !important;
+  background: #ffffff;
+  border: 1px solid #e6ebf3;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 35px rgba(29, 55, 92, 0.07) !important;
+}
+
+.login-title {
+  color: #173b70;
+  text-align: center;
+  font-size: 29px !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.7px;
+}
+
+.login-description {
+  color: #78869b;
+  text-align: center;
+  font-size: 13px !important;
+  line-height: 1.8;
+  margin-top: 9px !important;
+  margin-bottom: 28px !important;
+}
+
+/* =========================================
+   7. FORM INPUTS
+========================================= */
+
+.MuiTextField-root,
+.MuiFormControl-root {
+  margin-top: 10px;
+}
+
+.MuiOutlinedInput-root {
+  background: #ffffff;
+  border-radius: 9px !important;
+}
+
+.MuiOutlinedInput-notchedOutline {
+  border-color: #dce4ef !important;
+}
+
+.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #8caed9 !important;
+}
+
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #1976d2 !important;
+  border-width: 2px !important;
+}
+
+.MuiInputLabel-root {
+  color: #75849a;
+}
+
+/* =========================================
+   8. BUTTONS
+========================================= */
+
+.MuiButton-root {
+  font-family: 'Inter', sans-serif !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  border-radius: 9px !important;
+  transition: all 0.2s ease !important;
+}
+
+.MuiButton-contained {
+  padding: 11px 22px !important;
+  box-shadow: none !important;
+}
+
+.MuiButton-contained:hover {
+  box-shadow: 0 5px 14px rgba(25, 118, 210, 0.18) !important;
+  transform: translateY(-1px);
+}
+
+.MuiButton-outlined {
+  padding: 9px 18px !important;
+}
+
+/* =========================================
+   9. BITCOIN RATES PANEL
+========================================= */
+
+.bitcoin-panel {
+  padding: 32px !important;
+  background: #ffffff;
+  border: 1px solid #e6ebf3;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 28px rgba(29, 55, 92, 0.06) !important;
+}
+
+.bitcoin-panel > .MuiTypography-h6 {
+  color: #263b59;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* =========================================
+   10. CURRENCY SELECTOR
+========================================= */
+
+.currency-selector {
+  margin-top: 20px !important;
+  margin-bottom: 25px !important;
+}
+
+.currency-selector .MuiSelect-select {
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.currency-selector .MuiInputLabel-root {
+  font-size: 14px;
+}
+
+/* =========================================
+   11. BITCOIN PRICE
+========================================= */
+
+.bitcoin-price {
+  display: block;
+  color: #1769c2;
+  font-size: 35px !important;
+  font-weight: 800 !important;
+  letter-spacing: -1px;
+  margin-top: 12px !important;
+}
+
+.bitcoin-label {
+  color: #78869b;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================
+   12. MOOD SECTION
+========================================= */
+
+.mood-section {
+  text-align: center;
+  padding: 18px 0 25px;
+}
+
+.mood-section .MuiTypography-root {
+  color: #65758c;
+}
+
+.mood-section .MuiButton-root {
+  margin-top: 15px;
+}
+
+.mood-section .MuiTypography-h2 {
+  font-size: 65px;
+  margin: 12px 0;
+}
+
+/* =========================================
+   13. ALERTS AND LOADING
+========================================= */
+
+.MuiAlert-root {
+  border-radius: 9px !important;
+  font-size: 13px;
+}
+
+.MuiCircularProgress-root {
+  color: #1976d2;
+}
+
+/* =========================================
+   14. FOOTER
+========================================= */
+
+.app-footer {
+  margin-top: 55px;
+  padding: 22px;
+  text-align: center;
+  color: #8a96a8;
+  font-size: 12px;
+  border-top: 1px solid #e7ecf3;
+  background: #ffffff;
+}
+
+/* =========================================
+   15. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .page-container {
+    padding-top: 35px;
+  }
+
+  .home-hero h4 {
+    font-size: 27px;
+  }
+
+  .bitcoin-price {
+    font-size: 30px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-container {
+    width: 94%;
+    padding-top: 25px;
+    padding-bottom: 35px;
+  }
+
+  .MuiToolbar-root {
+    min-height: 64px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  .MuiAppBar-root .MuiButton-root {
+    padding: 7px 8px;
+    font-size: 11px;
+  }
+
+  .home-hero {
+    padding: 35px 18px !important;
+  }
+
+  .home-hero h4 {
+    font-size: 23px;
+  }
+
+  .post-list {
+    margin-top: 30px;
+  }
+
+  .login-paper {
+    padding: 28px 22px !important;
+  }
+
+  .login-title {
+    font-size: 25px !important;
+  }
+
+  .bitcoin-panel {
+    padding: 22px !important;
+  }
+
+  .bitcoin-price {
+    font-size: 27px !important;
+  }
+
+  .mood-section .MuiTypography-h2 {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 380px) {
+  .MuiAppBar-root .MuiButton-root {
+    padding: 6px;
+    font-size: 10px;
+  }
+
+  .home-hero h4 {
+    font-size: 21px;
+  }
+
+  .bitcoin-price {
+    font-size: 24px !important;
+  }
+}
